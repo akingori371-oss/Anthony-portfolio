@@ -5,10 +5,11 @@ import {
   Braces,
   Database,
   GitBranch,
-  Github,
   Server,
   Wind,
 } from "lucide-react";
+
+import { FaGithub } from "react-icons/fa";
 
 const skillGroups = [
   {
@@ -34,7 +35,7 @@ const skillGroups = [
     title: "Tools",
     skills: [
       { name: "Git", icon: GitBranch },
-      { name: "GitHub", icon: Github },
+      { name: "GitHub", icon: FaGithub },
       { name: "Vite", icon: Code2 },
     ],
   },

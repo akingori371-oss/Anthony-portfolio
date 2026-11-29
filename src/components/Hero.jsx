@@ -1,11 +1,12 @@
 
+
 import {
   ArrowDown,
   ArrowUpRight,
   Code2,
-  Github,
-  Linkedin,
 } from "lucide-react";
+
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 function Hero() {
   return (
@@ -53,7 +54,7 @@ function Hero() {
             aria-label="GitHub profile"
             className="text-[var(--muted)] transition-colors hover:text-[var(--accent)]"
           >
-            <Github size={21} />
+            <FaGithub size={21} />
           </a>
 
           <a
@@ -63,7 +64,7 @@ function Hero() {
             aria-label="LinkedIn profile"
             className="text-[var(--muted)] transition-colors hover:text-[var(--accent)]"
           >
-            <Linkedin size={21} />
+            <FaLinkedin size={21} />
           </a>
         </div>
       </div>

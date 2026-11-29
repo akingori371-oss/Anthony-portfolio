@@ -1,5 +1,6 @@
 
-import { ArrowUpRight, Github, ExternalLink } from "lucide-react";
+import { ArrowUpRight, ExternalLink } from "lucide-react";
+import { FaGithub } from "react-icons/fa";
 
 const projects = [
   {
@@ -110,7 +111,7 @@ function Projects() {
                     aria-label={`GitHub repository for ${project.name}`}
                     className="text-[var(--muted)] hover:text-[var(--accent)]"
                   >
-                    <Github size={20} />
+                    <FaGithub size={20} />
                   </a>
                 )}
 
